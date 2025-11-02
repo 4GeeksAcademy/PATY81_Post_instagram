@@ -1,0 +1,78 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 16px;
+  min-height: 100vh;
+  margin: 0;
+  padding:40px 20px;
+  box-sizing: border-box;
+  background-color: whitesmoke;
+  font-family: 'Roboto', sans-serif;
+  overflow: auto;
+  border: solid 1px black;
+}
+
+.post {
+  width: 100%;
+  max-width: 420px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: 'roboto', sans-serif;
+}
+
+.post-img img {
+  width: 100%;
+  height: auto;  
+  
+  }
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ 
+.post-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fa-html5 {
+  font-size: 36px;
+  color: black;
+}
+
+.post-user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.1;
+  font-size: 13px;
+}
+
+.post-user-info p {
+  margin: 0;
+}
+
+.post-icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    }
+.post-icons-left {
+  display: flex;
+  gap: 14px;
+  font-size: 25px;
+}
+
+.post-icons-right {
+ font-size: 25px;
+}
+
+.post-body p {
+  font-size: 14px;
+  
+}
